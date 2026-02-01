@@ -1,0 +1,105 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "openai.com",
+        "chat.openai.com",
+        "api.openai.com",
+        "platform.openai.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        ".openai.com"
+      ]
+    },
+    {
+      "domain": [
+        "anthropic.com",
+        "claude.ai",
+        "claude2.ai",
+        "console.anthropic.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        ".anthropic.com"
+      ]
+    },
+    {
+      "domain": [
+        "gemini.google.com",
+        "ai.google",
+        "palm.google.com",
+        "bard.google.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        ".google.ai"
+      ]
+    },
+    {
+      "domain": [
+        "copilot.microsoft.com",
+        "www.bing.com",
+        "edgeservices.bing.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        ".bing.com"
+      ]
+    },
+    {
+      "domain": [
+        "perplexity.ai",
+        "www.perplexity.ai"
+      ]
+    },
+    {
+      "domain": [
+        "huggingface.co",
+        "huggingface.co",
+        "*.huggingface.co"
+      ]
+    },
+    {
+      "domain": [
+        "stability.ai",
+        "api.stability.ai"
+      ]
+    },
+    {
+      "domain": [
+        "midjourney.com",
+        "www.midjourney.com"
+      ]
+    },
+    {
+      "domain": [
+        "cohere.ai",
+        "dashboard.cohere.ai"
+      ]
+    },
+    {
+      "domain": [
+        "you.com",
+        "api.you.com"
+      ]
+    },
+    {
+      "domain": [
+        "quora.com",
+        "poe.com"
+      ]
+    },
+    {
+      "domain": [
+        "novelai.net",
+        "image.novelai.net"
+      ]
+    }
+  ]
+}
